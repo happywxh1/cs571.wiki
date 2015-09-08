@@ -1,4 +1,5 @@
-1. Results of various method:# 
+1. Results of various method:   
+
    AdaGrad method non-averaging: final evaluation score 95.34, the score keeps increasing step by step
    AdaGrad method averaging: final evaluation score 93.86; the score doesn't keep increasing, oscillate around 94.00, doesn't increase much 
    Perceptron non-averaging: final evaluation score 94.22; the score doesn't keep increasing

@@ -21,4 +21,15 @@ Score keeps increasing for each iteration; final score=97.10 after 3 iterations
 Score keeps increasing for each iteration; final score=97.09 after 3 iterations   
 **Final Score = 97.10**
 
+**3. (Use different algorithm and different feature extractor) AdaGrad: average = false, learning rate = 0.01, bias = 0.0; Add feature "ID" in the learning**   
+The results is the same with the result of **step 2**  
+**a.** Training Set 0: # of instances: 912344;   # of labels : 45;   # of features : 275649  
+Score keeps increasing for each iteration, final score: 97.05 after 8 iterations   
+**b.** Training Set 1: # of instances: 912344;   # of labels : 45;   # of features : 276253  
+Score keeps increasing for each iteration; final score=97.10 after 2 iterations   
+**c.** Training Set 2: # of instances: 912344;   # of labels : 45;   # of features : 276288  
+Score keeps increasing for each iteration; final score=97.10 after 3 iterations   
+**d.** Training Set 3: # of instances: 912344;   # of labels : 45;   # of features : 276324   
+Score keeps increasing for each iteration; final score=97.09 after 3 iterations   
+**Final Score = 97.10**    
 

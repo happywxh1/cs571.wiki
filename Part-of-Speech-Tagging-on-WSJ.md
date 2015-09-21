@@ -4,7 +4,10 @@ Score keeps increasing for each iteration, final score: 97.19 (7 iterations tota
 **b.** Training Set 1: # of instances: 912344;   # of labels : 45;   # of features : 276253  
 Score keeps increasing for each iteration; Converges in two iterations, final score=97.19  
 **c.** Training Set 2: # of instances: 912344;   # of labels : 45;   # of features : 276288  
-Score keeps increasing for each iteration; Converges in two iterations, final score=97.19  
+Score keeps increasing for each iteration; Converges in two iterations, final score=97.17   
 **d.** Training Set 3: # of instances: 912344;   # of labels : 45;   # of features : 276324   
-Score keeps increasing for each iteration; Converges in 3 iterations, score keeps increasing after each iteration;  final score=97.19
+Score keeps increasing for each iteration; Converges in 3 iterations, score keeps increasing after each iteration;  final score=97.19   
+**Final Score = 97.19**
+
+
 

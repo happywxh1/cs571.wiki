@@ -1,4 +1,5 @@
-public void getF1(NERNode[] gold, NERNode[] sys){
+public void getF1(NERNode[] gold, NERNode[] sys)
+{
     double f1;
     int precision, recall;
     int true = 0;

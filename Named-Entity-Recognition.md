@@ -1,10 +1,10 @@
- public void getF1(NERNode[] gold, NERNode[] sys)
- {  
-    double f1;  
-    int precision, recall;  
-    int true = 0;  
-    int gold_len=0, sys_len=0;  
-    for (int i = 0; i<gold.length; i++) {  
+  public void getF1(NERNode[] gold, NERNode[] sys)
+  {  
+     double f1;  
+     int precision, recall;  
+     int true = 0;  
+     int gold_len=0, sys_len=0;  
+     for (int i = 0; i<gold.length; i++) {  
         if(gold[i]!=null) gold_len++;  
         if(sys[i]!=null) sys_len++;  
 

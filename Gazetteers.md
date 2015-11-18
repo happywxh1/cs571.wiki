@@ -1,40 +1,13 @@
 Source: http://www.myenglishpages.com/site_php_files/grammar-lesson-masculine-feminine.php   
 
 Here are some examples:   
-Male	Female   
-actor	actress   
-author	authoress   
-bachelor	spinster   
-boy	girl    
-bridegroom	bride    
-brother	sister    
-conductor	conductress   
-count	countess   
-czar	czarina   
-dad	mum   
-daddy	mummy   
-duke	duchess   
-man	woman   
-emperor	empress   
-father	mother   
-god	goddess   
-grandfather	grandmother   
-heir	heiress   
-hero	heroine   
-host	hostess   
-husband	wife   
-king	queen   
-man	woman   
-master	mistress   
-murderer	murderess   
-nephew	niece   
-poet	poetess   
-policeman	policewoman   
-prince	princess   
-sir	madam   
-son	daughter   
-uncle	aunt   
-wizard	witch   
-waiter	waitress   
+Male:   
+actor, author, bachelor, boy, bridegroom, brother, conductor, count, czar, dad, duke, man, emperor, father,  	
+god, grandfather, heir, hero, host, husband, king, master, nephew, poet, policeman, prince, sir, son, uncle, wizard, waiter   
+
+Female:      
+actress, authoress, spinster, girl, bride, sister, conductress, countess, czarina, mum, duchess, woman, empress   
+mother, grandmother, heiress, heroine, hostess, wife, queen, mistress, murderess, niece, poetess, policewoman   
+princess, madam, daughter, aunt, witch, waitress   
 
 

@@ -10,4 +10,6 @@ actress, authoress, spinster, girl, bride, sister, conductress, countess, czarin
 mother, grandmother, heiress, heroine, hostess, wife, queen, mistress, murderess, niece, poetess, policewoman   
 princess, madam, daughter, aunt, witch, waitress   
 
-
+Person:   
+baby, child, companion, comrade, cousin, dancer, friend, guest, infant, owner, parent, passenger,
+president, pupil, relative, singer, student, teacher,
